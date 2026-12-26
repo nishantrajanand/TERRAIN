@@ -1,8 +1,4 @@
-<div align="center">
 
-<img src="docs/readme/hero.svg" alt="TERRAIN: Intelligent Planetary Systems. Understand the World. Simulate the Future." width="100%">
-
-<img src="docs/readme/logo.svg" alt="TERRAIN logo" width="96">
 
 # TERRAIN
 
