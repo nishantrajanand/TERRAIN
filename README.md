@@ -117,8 +117,6 @@ Explore TERRAIN through real application screenshots showcasing its 3D planetary
 &#x20; \<sub>Local AI, database, rendering and application configuration.\</sub>
 \</p>
 
-
-
 > [!TIP]
 > **Add live captures here.** Save them as `docs/readme/live-globe.png`, `live-city.png`, `live-flood.png` and `live-assistant.png`, then add them to this gallery.
 
