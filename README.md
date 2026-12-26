@@ -88,21 +88,36 @@ Its guiding rule is visible honesty: data is labelled as verified, derived, esti
 </table>
 
 <a id="gallery"></a>
-## ◈ Visual showcase
 
-These are real application captures from the project's verification folder. They were taken **with map tiles and Ollama unavailable**, so the basemap is blank and the assistant reads offline.
+## ◈ Visual Showcase
 
-<p align="center">
-<img src="verification/final/1440_EARTHQUAKE_run.png" alt="Earthquake screening with distance rings and results panel" width="100%">
-<br><sub><b>Earthquake screening:</b> distance rings, relative shaking index and declared data gaps</sub>
-</p>
+Explore TERRAIN through real application screenshots showcasing its 3D planetary visualization, urban intelligence, disaster simulation and system configuration.
 
-<table>
-<tr>
-<td width="50%"><img src="verification/final/1440_Disasters.png" alt="Disaster scenario panel"><br><sub><b>Scenario engine:</b> hazard types and their status</sub></td>
-<td width="50%"><img src="verification/final/1440_Settings.png" alt="Settings and local AI diagnostics"><br><sub><b>Diagnostics:</b> Ollama, database and rendering settings</sub></td>
-</tr>
-</table>
+### 🌍 3D Urban Digital Twin
+
+\<p align="center">
+&#x20; \<img src="docs/readme/screenshots/city-view\.png.jpeg" alt="TERRAIN 3D city visualization" width="100%">
+&#x20; \<br>
+&#x20; \<b>Interactive 3D City View\</b>
+&#x20; \<br>
+&#x20; \<sub>Explore urban environments through 3D buildings, roads, terrain and geographic visualization.\</sub>
+\</p>
+
+### ◈ Disaster Intelligence & Simulation
+
+\<table>   \<tr>     \<td width="50%" align="center">       \<img src="docs/readme/screenshots/earthquake-screening.png.jpeg" alt="Earthquake screening interface" width="100%">       \<br>       \<b>Earthquake Screening\</b>       \<br>       \<sub>Shaking analysis, distance visualization and data availability.\</sub>     \</td>     \<td width="50%" align="center">       \<img src="docs/readme/screenshots/scenario-engine.png.jpeg" alt="Disaster scenario engine" width="100%">       \<br>       \<b>Multi-Hazard Scenarios\</b>       \<br>       \<sub>Flood, fire and earthquake scenario interfaces.\</sub>     \</td>   \</tr> \</table>
+
+### ◈ System Configuration & Diagnostics
+
+\<p align="center">
+&#x20; \<img src="docs/readme/screenshots/diagnostics.png.jpeg" alt="TERRAIN settings and diagnostics" width="85%">
+&#x20; \<br>
+&#x20; \<b>System Diagnostics\</b>
+&#x20; \<br>
+&#x20; \<sub>Local AI, database, rendering and application configuration.\</sub>
+\</p>
+
+
 
 > [!TIP]
 > **Add live captures here.** Save them as `docs/readme/live-globe.png`, `live-city.png`, `live-flood.png` and `live-assistant.png`, then add them to this gallery.
