@@ -89,36 +89,6 @@ Its guiding rule is visible honesty: data is labelled as verified, derived, esti
 
 <a id="gallery"></a>
 
-<<<<<<< HEAD
-## ◈ Visual Showcase
-
-Explore TERRAIN through real application screenshots showcasing its 3D planetary visualization, urban intelligence, disaster simulation and system configuration.
-
-### 🌍 3D Urban Digital Twin
-
-\<p align="center">
-&#x20; \<img src="docs/readme/screenshots/city-view\.png.jpeg" alt="TERRAIN 3D city visualization" width="100%">
-&#x20; \<br>
-&#x20; \<b>Interactive 3D City View\</b>
-&#x20; \<br>
-&#x20; \<sub>Explore urban environments through 3D buildings, roads, terrain and geographic visualization.\</sub>
-\</p>
-
-### ◈ Disaster Intelligence & Simulation
-
-\<table>   \<tr>     \<td width="50%" align="center">       \<img src="docs/readme/screenshots/earthquake-screening.png.jpeg" alt="Earthquake screening interface" width="100%">       \<br>       \<b>Earthquake Screening\</b>       \<br>       \<sub>Shaking analysis, distance visualization and data availability.\</sub>     \</td>     \<td width="50%" align="center">       \<img src="docs/readme/screenshots/scenario-engine.png.jpeg" alt="Disaster scenario engine" width="100%">       \<br>       \<b>Multi-Hazard Scenarios\</b>       \<br>       \<sub>Flood, fire and earthquake scenario interfaces.\</sub>     \</td>   \</tr> \</table>
-
-### ◈ System Configuration & Diagnostics
-
-\<p align="center">
-&#x20; \<img src="docs/readme/screenshots/diagnostics.png.jpeg" alt="TERRAIN settings and diagnostics" width="85%">
-&#x20; \<br>
-&#x20; \<b>System Diagnostics\</b>
-&#x20; \<br>
-&#x20; \<sub>Local AI, database, rendering and application configuration.\</sub>
-\</p>
-=======
-
 ## ◈ Visual Showcase
 
 Explore TERRAIN through real application screenshots showcasing its 3D planetary visualization, urban intelligence, disaster simulation and system configuration.
@@ -153,7 +123,6 @@ Explore TERRAIN through real application screenshots showcasing its 3D planetary
     </td>
   </tr>
 </table>
->>>>>>> a3f74e5 (Update README visual showcase with application screenshots)
 
 ### ◈ System Configuration & Diagnostics
 
