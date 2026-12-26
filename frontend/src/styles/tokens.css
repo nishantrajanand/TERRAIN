@@ -1,0 +1,60 @@
+:root {
+  /* Core white & light-grey neutral surfaces */
+  --bg-app: #f3f5f8;
+  --bg-panel: #ffffff;
+  --bg-elevated: #f8fafc;
+  --bg-input: #ffffff;
+  --bg-hover: #f1f4f9;
+  --bg-active: #e8f1ff;
+  --bg-overlay: rgba(255, 255, 255, 0.94);
+  --bg-backdrop: rgba(15, 23, 42, 0.28);
+  --bg-map-shell: #e6ebf1;
+
+  /* Subtle light-grey borders */
+  --border-subtle: #e2e6ed;
+  --border-strong: #cbd2dd;
+
+  /* Minimal engineering shadows */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-overlay: 0 2px 8px rgba(15, 23, 42, 0.08);
+  --shadow-modal: 0 10px 28px rgba(15, 23, 42, 0.14);
+
+  /* Typography */
+  --text-primary: #0f2747;
+  --text-secondary: #526071;
+  --text-muted: #7b8798;
+
+  /* Restrained engineering blue accent */
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-muted: rgba(37, 99, 235, 0.08);
+  --accent-border: rgba(37, 99, 235, 0.34);
+
+  /* High-contrast semantic status colors for white surfaces */
+  --status-ok: #15803d;
+  --status-ok-bg: #eefaf2;
+  --status-ok-border: rgba(21, 128, 61, 0.25);
+
+  --status-warn: #a16207;
+  --status-warn-bg: #fef8e7;
+  --status-warn-border: rgba(161, 98, 7, 0.28);
+
+  --status-err: #b91c1c;
+  --status-err-bg: #fef2f2;
+  --status-err-border: rgba(185, 28, 28, 0.25);
+
+  --status-off: #526071;
+  --status-off-bg: #f1f5f9;
+  --status-off-border: rgba(82, 96, 113, 0.22);
+
+  /* Fonts */
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", "Consolas", ui-monospace, monospace;
+
+  /* Dimensions */
+  --topbar-height: 44px;
+  --sidebar-left-width: 224px;
+  --sidebar-right-width: 272px;
+  --radius-sm: 3px;
+  --radius-md: 4px;
+}

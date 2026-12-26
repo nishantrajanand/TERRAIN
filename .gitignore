@@ -1,0 +1,73 @@
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# Local databases and datasets
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+*.sql.gz
+data/*
+!data/.gitkeep
+!data/README.md
+
+# Local assets and downloaded models
+assets/*
+!assets/.gitkeep
+!assets/README.md
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Simulation outputs
+simulation/output/
+*.rou.xml
+*.net.xml
+*.sumocfg.tmp
+
+# Logs
+*.log
+logs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
